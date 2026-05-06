@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>New Employees</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="main-card">
+
+    <div class="card-heading">New Employees</div>
+
+    <div class="form-row">
+      <div class="field">
+        <label for="inp-name">Enter Name</label>
+        <input type="text" id="inp-name" autocomplete="off" />
+      </div>
+      <div class="field">
+        <label for="inp-profession">Enter Profession</label>
+        <input type="text" id="inp-profession" autocomplete="off" />
+      </div>
+      <div class="field">
+        <label for="inp-age">Enter Age</label>
+        <input type="number" id="inp-age" min="1" max="120" autocomplete="off" />
+      </div>
+    </div>
+
+    <button class="btn-add" onclick="addEmployee()">Add User</button>
+
+    <div class="msg hidden" id="msg-box">&nbsp;</div>
+
+    <div class="section-heading">Added Employees</div>
+
+    <div id="emp-list">
+      <p class="empty-text">You have 0 Employees.</p>
+    </div>
+  <script src="script.js"></script>
+</body>
+</html>
